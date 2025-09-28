@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "The first C# project- Guess Game", "The first C# project- Guess Game\The first C# project- Guess Game.csproj", "{EABCDAEB-B516-4535-8825-02EC4AF0C3AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EABCDAEB-B516-4535-8825-02EC4AF0C3AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EABCDAEB-B516-4535-8825-02EC4AF0C3AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EABCDAEB-B516-4535-8825-02EC4AF0C3AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EABCDAEB-B516-4535-8825-02EC4AF0C3AE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {78F1057A-4095-417E-BA19-F643CADEB799}
+	EndGlobalSection
+EndGlobal
